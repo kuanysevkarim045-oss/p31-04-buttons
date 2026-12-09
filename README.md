@@ -6,16 +6,16 @@
 
 | | ФИО | GitHub |
 |---|---|---|
-| Номер команды | | |
-| Студент 1 | | |
-| Студент 2 | | |
+| Номер команды | 6| 6|
+| Студент 1 | Абышев Рустем Асхатович| igataullin181|
+| Студент 2 | Куанышев Карим Канатович| kuanysevkarim045-oss|
 
-Тема нашего приложения (из задания 3): `впишите сюда`
+Тема нашего приложения (из задания 3): `Прокат самокатов`
 
 Ссылка на файл Figma команды (тот же файл):
 
 ```
-вставьте ссылку сюда
+https://www.figma.com/design/pam2N6z8zMdRJxhWjmWHDj/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-01
 ```
 
 ## Сегодня: компоненты
@@ -206,14 +206,14 @@
 
 | № | Вариант | Текст | Фон | Контраст |
 |---|---|---|---|---|
-| 1 | `Primary` · `Default` | `Neutral/0` | `Primary/500` | |
-| 2 | `Primary` · `Hover` | `Neutral/0` | `Primary/700` | |
-| 3 | `Primary` · `Pressed` | `Neutral/0` | `Primary/900` | |
-| 4 | `Secondary` · `Default` | `Primary/500` | `Neutral/0` | |
-| 5 | `Secondary` · `Hover` | `Primary/700` | `Primary/100` | |
-| 6 | `Secondary` · `Pressed` | `Primary/900` | `Primary/100` | |
-| 7 | `Text` · `Hover` | `Primary/700` | `Neutral/50` | |
-| 8 | `Text` · `Pressed` | `Primary/700` | `Neutral/100` | |
+| 1 | `Primary` · `Default` | `Neutral/0` | `Primary/500` | 5.83 |
+| 2 | `Primary` · `Hover` | `Neutral/0` | `Primary/700` | 9.22 |
+| 3 | `Primary` · `Pressed` | `Neutral/0` | `Primary/900` | 14.75 |
+| 4 | `Secondary` · `Default` | `Primary/500` | `Neutral/0` | 5.83 |
+| 5 | `Secondary` · `Hover` | `Primary/700` | `Primary/100` | 7.40 |
+| 6 | `Secondary` · `Pressed` | `Primary/900` | `Primary/100` | 11.84 |
+| 7 | `Text` · `Hover` | `Primary/700` | `Neutral/50` | 8.53 |
+| 8 | `Text` · `Pressed` | `Primary/700` | `Neutral/100` | 7.74 |
 
 ## Как сдать работу через GitHub
 
